@@ -44,15 +44,15 @@ genpkg_rules()
 			copy @std
 			cook_copy_icons 128
 			DEPENDS="cairo dbus eudev-lib fontconfig freetype \
-				fribidi giflib glib gst-plugins-base-1.0 \
-				gstreamer-1.0 harfbuzz libcrypto libinput \
+				fribidi giflib glib harfbuzz libcrypto libinput \
 				libjpeg libpng librsvg libssl libwebp \
-				libxkbcommon openjpeg2 poppler python tiff \
+				libxkbcommon openjpeg2 poppler tiff \
 				util-linux-mount xorg-libX11 \
 				xorg-libXcomposite xorg-libXcursor \
 				xorg-libXdamage xorg-libXext xorg-libXfixes \
 				xorg-libXi xorg-libXinerama xorg-libXrandr \
 				xorg-libXrender xorg-libXss xorg-libXtst zlib"
+			SUGGESTED="gstreamer-1.0 gst-plugins-base-1.0"
 			;;
 		efl-dev)
 			copy @dev 
