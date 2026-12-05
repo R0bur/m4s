@@ -42,6 +42,7 @@ genpkg_rules()
 		terminology-lang)
 			copy *.mo
 			DEPENDS="terminology"
+			CATEGORY="localization"
 			;;		
 	esac
 }
