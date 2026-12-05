@@ -41,6 +41,7 @@ genpkg_rules()
 		ephoto-lang)
 			copy *.mo
 			DEPENDS="ephoto"
+			CATEGORY="localization"
 			;;
 	esac
 }
