@@ -39,6 +39,7 @@ genpkg_rules()
 		moksha-lang)
 			copy *.mo
 			DEPENDS="moksha"
+			CATEGORY="localization"
 			;;
 	esac
 }
