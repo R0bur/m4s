@@ -43,6 +43,10 @@ genpkg_rules()
 		efl)
 			copy @std
 			cook_copy_icons 128
+			rm $fs/usr/bin/elementary_test \
+				$fs/usr/bin/elementary_perf \
+				$fs/usr/share/applications/elementary_test.desktop \
+				$fs/usr/share/applications/elementary_perf.desktop
 			DEPENDS="cairo dbus eudev-lib fontconfig freetype \
 				fribidi giflib glib harfbuzz libcrypto libinput \
 				libjpeg libpng librsvg libssl libwebp \
@@ -56,6 +60,8 @@ genpkg_rules()
 			;;
 		efl-dev)
 			copy @dev 
+			copy elementary_test elementary_perf
+			copy elementary_test.desktop elementary_perf.desktop
 			DEPENDS="dbus-dev eudev-dev jpeg-dev libinput-dev \
 				libsndfile-dev libxcb-dev libxkbcommon-dev \
 				openssl-dev pulseaudio-dev util-linux-mount-dev \
@@ -68,6 +74,7 @@ genpkg_rules()
 		efl-lang)
 			copy *.mo
 			DEPENDS="efl"
+			CATEGORY="localization"
 			;;
 	esac
 }
