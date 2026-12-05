@@ -8,8 +8,8 @@ MAINTAINER="robursw@gmail.com"
 LICENSE="CC0"
 WEB_SITE="https://github.com/r0bur/m4s"
 
-TARBALL="moksha041-profile-0.1.0.tar.gz"
-TARBALL_SHA256="24f7419a336b60992c3279c6e436c010bc501d217f9f265d3a544f705284d25e"
+TARBALL="moksha041-profile-0.1.1.tar.gz"
+TARBALL_SHA256="93a67d6b5ac53b69bf04c7101ae016525d7a1ff4c0f17f13bb16bd36107e21d8"
 WGET_URL="https://github.com/R0bur/m4s/raw/refs/heads/main/configs/$TARBALL"
 
 BUILD_DEPENDS=""
